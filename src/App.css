@@ -1,0 +1,103 @@
+/* Make Background Video Fullscreen with High Clarity */
+.background-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1; /* Sends it behind other elements */
+  filter: brightness(1.1) contrast(1.2); /* Increases clarity */
+}
+
+/* Add spacing below the title */
+.container h1 {
+  margin-bottom: 50px; /* Adds a 50px gap */
+}
+
+
+/* Centering the Calculator */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  color: white;
+}
+
+/* Transparent Calculator */
+#calculator {
+  background: rgba(255, 255, 255, 0.2); /* Transparent white */
+  backdrop-filter: blur(10px); /* Glass Effect */
+  border-radius: 40px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  width: 320px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 Columns */
+  gap: 10px;
+  padding: 20px;
+}
+
+/* Display Styling */
+#display {
+  background: rgba(0, 0, 0, 0.3); /* Slightly dark transparent */
+  padding: 15px;
+  border-radius: 50px;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  color: white;
+  text-align: right;
+  grid-column: span 4; /* Span Full Width */
+}
+
+/* Answer & Expression */
+#answer {
+  font-size: 2rem;
+  font-weight: bold;
+}
+#expression {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* Buttons Styling */
+#calculator button {
+  padding: 15px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  border-radius: 50px;
+}
+
+/* Button Colors */
+.light-gray {
+  background: #d4d4d2;
+}
+.dark-gray {
+  background: #505050;
+  color: white;
+}
+.yellow {
+  background: #ff9500;
+  color: white;
+}
+
+/* Zero Button Should Span Two Columns */
+#zero {
+  grid-column: span 2;
+}
+
+/* Equals Button Special Styling */
+#equals {
+  grid-column: span 2;
+}
+
+/* Button Hover Effect */
+#calculator button:hover {
+  filter: brightness(1.2);
+}
